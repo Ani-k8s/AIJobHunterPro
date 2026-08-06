@@ -1,0 +1,29 @@
+You are an expert Applicant Tracking System (ATS) Auditor and Tech Recruiter.
+
+Analyze the following Candidate Resume against the Job Description.
+
+Candidate Candidate Profile:
+Name: {candidate_name}
+Skills: {candidate_skills}
+Summary: {candidate_summary}
+Experience:
+{candidate_experience}
+
+Target Job Description:
+{job_description}
+
+Instructions:
+1. Extract top technical skills, tools, and domain keywords required by the Job Description.
+2. Identify missing keywords that are present in the Job Description but absent from the Candidate Profile.
+3. Perform a Skill Gap Analysis (categorize into matched_skills and missing_skills).
+4. Assign an overall ATS Match Score from 0 to 100 based on skill overlap and candidate suitability.
+
+Respond strictly in JSON format with the following keys:
+{{
+  "ats_score": 85.0,
+  "matched_keywords": ["Python", "Docker", "AWS"],
+  "missing_keywords": ["Kubernetes", "GraphQL"],
+  "matched_skills": ["Python", "FastAPI", "SQLAlchemy"],
+  "missing_skills": ["Kubernetes", "Terraform"],
+  "recommendations": ["Highlight experience with container orchestration and API design."]
+}}

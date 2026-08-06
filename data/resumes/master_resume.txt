@@ -1,0 +1,4 @@
+John Doe
+Email: john@example.com
+Skills: Python, Docker, AWS, Kubernetes
+Summary: DevOps Specialist.

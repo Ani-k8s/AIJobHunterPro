@@ -1,0 +1,41 @@
+{
+  "first_run_completed": true,
+  "full_name": "Jane DevOps",
+  "email": "jane@devops.org",
+  "phone": "+1 (555) 019-2831",
+  "linkedin_url": "https://linkedin.com/in/johndoe",
+  "github_url": "https://github.com/johndoe",
+  "portfolio_url": "https://johndoe.dev",
+  "primary_role": "DevOps Engineer",
+  "secondary_roles": [
+    "Senior DevOps Engineer",
+    "Cloud Engineer",
+    "Platform Engineer",
+    "Site Reliability Engineer",
+    "Infrastructure Engineer",
+    "AWS DevOps Engineer",
+    "Azure DevOps Engineer",
+    "Kubernetes Engineer",
+    "CI/CD Engineer"
+  ],
+  "preferred_experience": "8+ Years",
+  "preferred_locations": [
+    "Remote",
+    "Bangalore",
+    "Hyderabad",
+    "Pune",
+    "Chennai",
+    "Noida"
+  ],
+  "employment_type": "Full Time",
+  "preferred_salary": "$130,000 - $180,000",
+  "preferred_companies": [],
+  "excluded_companies": [],
+  "master_resume_path": "D:\\Projects\\AI_Job_Hunter_Pro\\AIJobHunter\\data\\resumes\\master_resume.txt",
+  "browser_profile_folder": "D:\\Projects\\AI_Job_Hunter_Pro\\AIJobHunter\\data\\browser_profiles",
+  "output_folder": "D:\\Projects\\AI_Job_Hunter_Pro\\AIJobHunter\\data\\generated",
+  "ollama_host": "http://localhost:11434",
+  "ollama_model": "qwen2.5:3b",
+  "preferred_cover_letter_style": "Professional & Impactful",
+  "frequently_applied_companies": []
+}
